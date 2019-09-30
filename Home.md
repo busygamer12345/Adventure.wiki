@@ -1,0 +1,3 @@
+Welcome to the Adventure wiki!
+
+# YAY YAY YA Y Wha should i Put here.....
